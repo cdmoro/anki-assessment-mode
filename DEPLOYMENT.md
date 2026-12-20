@@ -48,6 +48,6 @@ DOCS_BASE=/anki-exam-mode/ npm run docs:preview
 - Screenshots are reused from `docs/release/screenshots`.
 - Release draft pages under `docs/release` are excluded from the documentation site.
 - The site has no analytics or external search dependency. Search is indexed locally by VitePress.
-- Add the actual AnkiWeb code, source repository URL and public documentation URL once the first release has been published.
+- The public documentation is hosted at [https://anki-assessment-mode.netlify.app/](https://anki-assessment-mode.netlify.app/). Add the actual AnkiWeb code once the first release has been published.
 
 For additional platform guidance, see [VitePress deployment documentation](https://vitepress.dev/guide/deploy).

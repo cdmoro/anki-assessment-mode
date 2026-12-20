@@ -29,7 +29,7 @@ Assessment data is stored locally in your Anki profile and does not sync through
 
 ## Documentation
 
-The full [user guide](docs/guide/getting-started.md) covers assessments, note mapping, generated choices, hints, history, presets and troubleshooting.
+**[Read the online documentation](https://anki-assessment-mode.netlify.app/)** or browse the [user guide in this repository](docs/guide/getting-started.md). It covers assessments, note mapping, generated choices, hints, history, presets and troubleshooting.
 
 The documentation website is built with VitePress:
 

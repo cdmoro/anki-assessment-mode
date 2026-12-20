@@ -2,46 +2,43 @@
 
 Hi everyone!
 
-I've been using Anki to prepare for the Life in the UK test, and one thing I kept wanting was a way to take a mock exam using the questions I already had in my decks.
+I’ve been using Anki to prepare for the Life in the UK test, and I kept wishing I could take a mock exam using the questions I already had in my decks.
 
-Anki is great for spaced repetition, but sometimes I want to see how much I actually know under exam conditions: a random set of questions, a time limit, a pass mark, and a score at the end. I didn't want those attempts to affect my normal reviews or FSRS scheduling either.
+Anki is great for spaced repetition, but sometimes I just want to know how prepared I actually am: give me 24 random questions, set a time limit and a pass mark, and show me how I did at the end. I also wanted to do this without affecting my normal reviews or FSRS scheduling.
 
-So I built **Assessment Mode for Anki**, a desktop add-on that uses your existing notes as a question bank. It is designed to complement regular Anki reviews, not replace them, and it isn't tied to any particular subject or exam.
+So I built **Assessment Mode for Anki**.
+
+It's an independent desktop add-on that uses your existing notes as a question bank. The idea is to complement Anki's regular review process, not replace it, and it isn't tied to a particular subject, exam or note type.
+
+![Assessment Mode in Practice mode](https://raw.githubusercontent.com/cdmoro/anki-assessment-mode/main/docs/release/screenshots/02-practice-feedback.png)
 
 ## What can you do with it?
 
-- **Practice:** move freely between questions, verify answers immediately, and get explanations and progressive hints when available.
-- **Exam:** answer questions in order without going back, with optional time limits and feedback only after submission.
-- **Use your existing decks:** create assessments from a single deck or from a parent deck and its subdecks.
-- **Mix different question types:** single-answer and multiple-answer questions, True/False, and open questions with typed answers or mental recall. Multiple-choice answers are graded automatically; open answers are self-graded against the reference answer.
-- **Configure your assessments:** choose the number of questions, pass mark, question order, answer shuffling, and more. You can also prioritize cards you've forgotten most often in Anki.
-- **Track your progress:** review mistakes, retry assessments directly from Anki’s deck list, save reusable presets, resume unfinished sessions, and see how your scores change over time.
+- **Practice or take an exam.** Get immediate feedback and hints in Practice, or take a sequential, optionally timed exam with feedback after submission.
+- **Create your own mock exams.** Pick a deck or parent deck, set the number of questions and pass mark, and shuffle questions and answers. You can also prioritize cards you've forgotten most often.
+- **Use different question formats.** Single and multiple-answer multiple choice, True/False, typed answers and free recall. Choice questions are graded automatically, while open answers are self-graded against the reference.
+- **Track your progress.** Review mistakes, retry assessments, resume unfinished sessions, save presets and compare your scores over time.
 
-There's also an experimental option for generating multiple-choice questions from ordinary Q&A notes by using other answers from your deck as distractors. It works best with homogeneous decks containing similar questions and answers, and the generated options aren't guaranteed to make sense or be unambiguous.
+![Assessment results](https://raw.githubusercontent.com/cdmoro/anki-assessment-mode/main/docs/release/screenshots/06-results.png)
 
-## What about custom note types?
+There’s also an experimental option that turns ordinary Q&A notes into multiple-choice questions by using answers from other notes as distractors. It works best with homogeneous decks; generated options can sometimes be unrelated, ambiguous or also correct.
 
-Assessment Mode is designed to work independently of note-type names, card templates and other add-ons. It recognizes familiar field structures automatically. For other note types, a reusable field mapping lets you tell the add-on which fields contain the question, answers, options, explanation, source or hint.
+The add-on works independently of note-type names and other add-ons. Common field structures are recognized automatically, and reusable field mappings let you configure other field-based note types. Cloze and Image Occlusion are not supported yet, and original card templates are not executed.
 
-The first release focuses on field-based question types. Cloze, Image Occlusion and complex card templates are not currently supported.
+## How am I doing over time?
 
-## Screenshots
+You can see your assessment history independently of Anki's normal reviews, and the five latest attempts appear directly on the main deck list so you can start or retry an assessment in one click.
 
-<!-- Upload directly to the forum, in this order:
-     screenshots/01-setup.png
-     screenshots/02-practice-feedback.png
-     screenshots/04-timed-exam.png
-     screenshots/06-results.png
-     screenshots/07-history.png
-     screenshots/08-home-recent-assessments.png
--->
+![Recent assessments in Anki's deck list](https://raw.githubusercontent.com/cdmoro/anki-assessment-mode/main/docs/release/screenshots/08-home-recent-assessments.png)
 
-Download: [AnkiWeb](ANKIWEB_URL)
+## Download and documentation
 
-Source code and issue tracker: [GitHub](GITHUB_URL)
+- [AnkiWeb — install the add-on](ANKIWEB_URL)
+- [Documentation — guides and screenshots](https://anki-assessment-mode.netlify.app/)
+- [GitHub — source code and issue tracker](https://github.com/cdmoro/anki-assessment-mode)
 
 Once installed, you can start an assessment from **Tools → Assessment Mode → Start assessment…**, or directly from a deck's overview.
 
-This is the first public release, so I'd really appreciate feedback, especially from people using Anki to prepare for exams or working with unusual note types. I'd love to know how it fits into your workflow and what you think is missing.
+This is the first public release, so I’d love to hear what you think, especially if you're using Anki to prepare for exams. I'm particularly interested in how it fits into different study workflows and what kinds of assessments would be useful to you.
 
 Thanks!

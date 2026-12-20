@@ -1,7 +1,7 @@
 # First public release — publishing kit
 
 - [Forum announcement](forum-post.md) — proposed title and Markdown copy.
-- [AnkiWeb description](ankiweb-description.html) — HTML copy ready to paste; append public screenshot URLs and source/discussion links once available.
+- [AnkiWeb description](ankiweb-description.html) — HTML copy ready to paste with selected screenshots hosted in the GitHub repository. Verify that the repository is public and images load before publishing; append the forum discussion link once available.
 - The dialogs are captured from a disposable Anki profile; its sample notes and assessment history are demonstration data, not personal records. The home screenshot uses Anki's deck-browser and toolbar renderers with the real add-on hook and Anki's bundled styles, captured in headless Chromium.
 
 ## Screenshot gallery
@@ -24,7 +24,7 @@ Use the first six in the public listing (the remaining two are optional). For th
 - Confirm the package name, release version and supported Anki versions (do not claim untested versions).
 - Run `make test` and `make build-addon`, then install/test the exact built archive.
 - Publish the repository with the chosen open-source license, if not already public.
-- Upload the screenshots and replace the forum draft's `ANKIWEB_URL` and `GITHUB_URL`; append the verified source and discussion links to the AnkiWeb description.
+- Verify the screenshot URLs, replace the forum draft's `ANKIWEB_URL`, and append the forum discussion link to the AnkiWeb description.
 - Optionally add a dark-mode screenshot.
 - Preview both public posts before submitting.
 
