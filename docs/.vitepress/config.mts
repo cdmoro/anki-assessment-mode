@@ -62,6 +62,7 @@ export default defineConfig({
       { text: 'FAQ', link: '/faq' },
     ],
     sidebar,
+    socialLinks: [{ icon: 'github', link: 'https://github.com/cdmoro/anki-assessment-mode' }],
     search: { provider: 'local' },
     outline: [2, 3],
     footer: {
