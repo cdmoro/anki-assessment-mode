@@ -23,7 +23,7 @@ Assessment Mode is an Anki Desktop add-on that uses your existing notes as a que
 
 Once installed, restart Anki and open a deck. Click **Assessment…**, or use **Tools → Assessment Mode → Start assessment…**. Choose Practice or Exam, configure the rules and start.
 
-Standard Basic and supported Material-style multiple-choice notes are automatically mapped. Other field-based note types can be mapped manually. Cloze, Image Occlusion and complex card templates are not currently supported. Generated multiple-choice options are experimental and work best with homogeneous question banks; review the generated alternatives before relying on them for a formal exam.
+Assessment Mode is independent of note-type names, templates and other add-ons. It recognizes familiar field structures automatically and offers reusable field mappings for other note types. Cloze, Image Occlusion and complex card templates are not currently supported. Generated multiple-choice options are experimental and work best with homogeneous question banks; review the generated alternatives before relying on them for a formal exam.
 
 Assessment data is stored locally in your Anki profile and does not sync through AnkiWeb. Anki Desktop is required.
 

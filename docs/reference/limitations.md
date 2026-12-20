@@ -6,7 +6,7 @@ Assessment Mode is an independent Anki Desktop add-on. It does not run in AnkiMo
 
 Qt renders field HTML and local images with its native palette. Anki audio tags use the native audio player: prompt audio plays when a question is shown, recall answer audio plays when revealed, and visible audio can be replayed individually.
 
-- Standard Basic and supported Material-style multiple-choice mappings are recognized automatically. Other field-based note types require confirmation or mapping.
+- Compatibility is based on a note’s fields, not the name of its note type or the add-on that created it. Familiar field structures are recognized automatically; other field-based note types require confirmation or mapping.
 - Each note contributes at most one question, even if it has more than one card.
 - Cloze and Image Occlusion are not currently supported.
 - The original card template, advanced CSS and JavaScript are not executed. Local images and Anki audio in mapped fields are supported.

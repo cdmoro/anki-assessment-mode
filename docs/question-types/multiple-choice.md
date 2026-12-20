@@ -8,9 +8,9 @@ Assessment Mode supports single-answer and multiple-answer questions with up to 
 
 ![Multiple-answer feedback](../release/screenshots/02-practice-feedback.png)
 
-## Create a compatible note type
+## Example field structure
 
-A standard Material-style multiple-choice note can use these fields:
+Assessment Mode does not require a specific note type or another add-on. The following table shows one example of fields for a multiple-choice question:
 
 | Field | Example |
 | --- | --- |
@@ -23,7 +23,7 @@ A standard Material-style multiple-choice note can use these fields:
 | Explanation (optional) | The Isle of Man and Jersey are Crown Dependencies. |
 | Source (optional) | Your reference |
 
-For other note types, use [field mapping](field-mapping.md) to identify the question, options and answer key.
+Field names are not mandatory. If your existing notes use a different structure, use [field mapping](field-mapping.md) to identify the question, options and answer key.
 
 ## Shuffle and recall
 

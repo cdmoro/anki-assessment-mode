@@ -1,10 +1,12 @@
 # Field mapping
 
-Assessment Mode reads note fields rather than executing Anki card templates. A field mapping tells it where to find the information needed for each question, and is saved per note type.
+Assessment Mode reads note fields rather than executing Anki card templates. It is independent of note-type names and the add-on that created them. A field mapping tells it where to find the information needed for each question, and is saved per note type.
 
 ## Automatic mapping
 
-Use **Review field mapping…** in the setup dialog to edit a selected note type’s field mapping. Established Basic and Material mappings are automatic; other note types open with suggested fields (including case-insensitive names and indexed options such as Option A, Option_1, or Choice-2) for confirmation. Unknown or ambiguous fields remain unselected. Mappings are saved by note-type ID in `exam-mode-field-mappings.json` in the active profile directory, alongside the collection database.
+Familiar field structures are mapped automatically, including Q&A notes with Front and Back fields and choice questions with Question, Option A/Option B/etc. and a Correct answers field containing letter keys. These are field conventions, not required note types. For other structures, Assessment Mode suggests fields (including case-insensitive names and indexed options such as Option A, Option_1, or Choice-2) for confirmation. Unknown or ambiguous fields remain unselected.
+
+Use **Review field mapping…** in the setup dialog to edit a selected note type’s mapping. Mappings are saved by note-type ID in `exam-mode-field-mappings.json` in the active profile directory, alongside the collection database.
 
 ## Map a custom note type
 

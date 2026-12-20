@@ -10,7 +10,7 @@ Yes. Select the parent deck and enter 24 questions. Its subdecks form one questi
 
 ## Do I need specially designed multiple-choice note types?
 
-No. Basic and other Q&A notes work as open questions. You can map other note types, or experiment with [generated multiple choice](question-types/generated-multiple-choice.md).
+No. You can use your existing field-based Q&A or multiple-choice notes, irrespective of the note-type name or the add-on that created them. Map their fields when necessary, or experiment with [generated multiple choice](question-types/generated-multiple-choice.md).
 
 ## Does typed-answer mode grade my answers automatically?
 

@@ -21,7 +21,7 @@ There's also an experimental option for generating multiple-choice questions fro
 
 ## What about custom note types?
 
-Standard Basic notes and supported Material-style multiple-choice notes are recognized automatically. For other note types, a reusable field mapping lets you tell the add-on which fields contain the question, answers, options, explanation, source or hint.
+Assessment Mode is designed to work independently of note-type names, card templates and other add-ons. It recognizes familiar field structures automatically. For other note types, a reusable field mapping lets you tell the add-on which fields contain the question, answers, options, explanation, source or hint.
 
 The first release focuses on field-based question types. Cloze, Image Occlusion and complex card templates are not currently supported.
 
